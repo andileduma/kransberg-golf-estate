@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kransberg Golf &amp; Country Estate | Mountain Valley Golf &amp; Family Living</title>
+  <meta name="description" content="Kransberg Golf &amp; Country Estate in the Paarl and Franschhoek foothills. Championship mountain parkland golf, wild olive family trails, and sandstone homes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kransberg: {
+              base: '#F6F3EC',
+              surface: '#EAE4D8',
+              ink: '#1E2220',
+              'ink-muted': '#4E5752',
+              dark: '#1E2220',
+              'dark-muted': '#C8CDC9',
+              sage: '#3D5245',
+              'sage-hover': '#2E3F35',
+              'sage-on-dark': '#8BA895',
+              ochre: '#9B6B43',
+              'ochre-text': '#7A512E',
+              'ochre-on-dark': '#D4A77E',
+              hairline: '#D6CEC0',
+              'hairline-dark': '#333A36',
+              sandstone: '#CFC4B2',
+              oak: '#A67C52'
+            }
+          },
+          fontFamily: {
+            serif: ['Libre Baskerville', 'Georgia', 'serif'],
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            mono: ['IBM Plex Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-kransberg-base text-kransberg-ink font-sans antialiased">
+
+  <!-- Global Navigation (4 Lifestyle Links + 1 Primary CTA; Zero HOA/Admin Links) -->
+  <header class="kr-header" data-theme="dark-hero">
+    <div class="kr-container flex items-center justify-between h-20">
+      <a href="./index.html" class="font-serif-editorial text-lg tracking-[0.22em] uppercase">KRANSBERG</a>
+
+      <nav class="hidden lg:flex items-center gap-9" aria-label="Primary estate navigation">
+        <a href="./the-course.html" class="kr-nav-link">The Course</a>
+        <a href="./valley-living.html" class="kr-nav-link">Valley Living</a>
+        <a href="./homes.html" class="kr-nav-link">Homes &amp; Stands</a>
+        <a href="./clubhouse.html" class="kr-nav-link">The Clubhouse</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center">
+        <a href="./index.html#enquire" class="kr-btn-sage">Book a Private Visit</a>
+      </div>
+
+      <button type="button" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-current/30" data-drawer-open aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Frosted Limestone Mobile Drawer -->
+  <div class="kr-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="kr-mobile-drawer" aria-label="Mobile navigation">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-kransberg-hairline">
+        <span class="font-serif-editorial text-base tracking-[0.22em] uppercase">KRANSBERG</span>
+        <button type="button" class="w-10 h-10 rounded-full border border-kransberg-hairline inline-flex items-center justify-center" data-drawer-close aria-label="Close menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-5 pt-8">
+        <a href="./the-course.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>The Course</a>
+        <a href="./valley-living.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>Valley Living</a>
+        <a href="./homes.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>Homes &amp; Stands</a>
+        <a href="./clubhouse.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>The Clubhouse</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-kransberg-hairline">
+      <a href="./index.html#enquire" class="kr-btn-sage w-full text-center" data-drawer-close>Book a Private Visit</a>
+      <p class="mt-4 text-xs text-kransberg-ink-muted">Paarl &amp; Franschhoek Foothills · Private Viewing by Appointment</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- SECTION 01: CONNECT (Full-Bleed Dawn Arrival Hero · Pa1/aJ + Loggia) -->
+    <section class="relative min-h-[100svh] flex flex-col justify-between overflow-hidden bg-kransberg-dark">
+      <img src="./images/hero-dawn-fairway.jpg" alt="Dawn mist lifting over Kransberg mountain valley parkland golf fairway" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 kr-scrim-hero" aria-hidden="true"></div>
+
+      <div class="relative z-10 pt-28 md:pt-32 flex justify-center overflow-hidden px-4">
+        <span class="kr-watermark-hero" aria-hidden="true">KRANSBERG</span>
+      </div>
+
+      <div class="relative z-10 kr-container pb-10 md:pb-14">
+        <div class="max-w-2xl" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Paarl &amp; Franschhoek Valley Sanctuary</p>
+          <h1 class="font-serif-editorial text-kransberg-base text-4xl sm:text-5xl lg:text-[4.25rem] leading-[1.08] tracking-[-0.025em]">
+            Wake up to mountain stillness and <em class="italic">dawn fairways</em>
+          </h1>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#pathways" class="kr-btn-light">Explore the Estate</a>
+            <a href="#enquire" class="kr-btn-outline-dark">Book a Private Visit</a>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-5 border-t border-kransberg-base/25 flex flex-wrap items-center justify-between gap-4 text-xs font-mono-tabular uppercase tracking-[0.12em] text-kransberg-dark-muted">
+          <span>Par 72 Parkland · 580 ha Valley Sanctuary · Paarl &amp; Franschhoek Foothills</span>
+          <span>140 Private Freehold Stands</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: IDENTIFY (3 Tall Vertical Lifestyle Pathway Cards · Pa1/a1K) -->
+    <section id="pathways" class="kr-section bg-kransberg-base">
+      <div class="kr-container grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+        <div class="lg:col-span-3 lg:pt-4" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">02 · Pathways</p>
+          <h2 class="font-serif-editorial text-3xl lg:text-[2.2rem] leading-[1.16] tracking-[-0.02em] text-kransberg-ink">
+            How do you picture your <em class="italic">days here?</em>
+          </h2>
+          <p class="mt-4 text-base text-kransberg-ink-muted leading-relaxed">
+            Three distinct lifestyle routes into the valley, shaped around golf, family freedom, and enduring sandstone homes.
+          </p>
+        </div>
+
+        <div class="lg:col-span-9 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <a href="./the-course.html" class="group relative rounded-[14px] overflow-hidden aspect-[3/4] block bg-kransberg-dark" data-gsap="reveal-image">
+            <img src="./images/course-tee-dawn.jpg" alt="Dawn walk onto the opening mountain fairway at Kransberg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <div class="absolute top-4 right-4 w-10 h-10 rounded-full kr-glass-pill flex items-center justify-center text-kransberg-ink transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">&#8599;</div>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-1">The Course</p>
+              <h3 class="font-serif-editorial text-xl">Walk on morning rounds</h3>
+              <p class="mt-1.5 text-sm text-kransberg-dark-muted">Eighteen parkland holes framed by sandstone peaks.</p>
+            </div>
+          </a>
+
+          <a href="./valley-living.html" class="group relative rounded-[14px] overflow-hidden aspect-[3/4] block bg-kransberg-dark" data-gsap="reveal-image">
+            <img src="./images/valley-cycling.jpg" alt="Family cycling peacefully along shaded wild olive trails" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <div class="absolute top-4 right-4 w-10 h-10 rounded-full kr-glass-pill flex items-center justify-center text-kransberg-ink transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">&#8599;</div>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-1">Valley Living</p>
+              <h3 class="font-serif-editorial text-xl">Safe trails and open lawns</h3>
+              <p class="mt-1.5 text-sm text-kransberg-dark-muted">Car calmed lanes and wild olive childhoods.</p>
+            </div>
+          </a>
+
+          <a href="./homes.html" class="group relative rounded-[14px] overflow-hidden aspect-[3/4] block bg-kransberg-dark" data-gsap="reveal-image">
+            <img src="./images/home-sandstone-veranda.jpg" alt="Warm Paarl sandstone veranda overlooking mountain fairways" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <div class="absolute top-4 right-4 w-10 h-10 rounded-full kr-glass-pill flex items-center justify-center text-kransberg-ink transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">&#8599;</div>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-1">Homes &amp; Stands</p>
+              <h3 class="font-serif-editorial text-xl">Warm stone and mountain light</h3>
+              <p class="mt-1.5 text-sm text-kransberg-dark-muted">Fairway villas, ridge homesteads, and serviced stands.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: DIFFERENTIATE (Sweeping Valley Panorama + Floating Insets + 4-Figure Stat Strip · Pa1/aR + a3) -->
+    <section class="kr-section bg-kransberg-surface">
+      <div class="kr-container">
+        <div class="max-w-3xl mb-10" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">03 · Valley Distinctions</p>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.85rem] leading-[1.14] tracking-[-0.02em] text-kransberg-ink">
+            A low density mountain valley where <em class="italic">indigenous fynbos</em> holds every view.
+          </h2>
+        </div>
+
+        <div class="relative pb-10 md:pb-16" data-gsap="reveal-image">
+          <div class="rounded-[20px] overflow-hidden aspect-[16/9] md:aspect-[21/9] bg-kransberg-dark">
+            <img src="./images/valley-meadow-panorama.jpg" alt="Sweeping Paarl and Franschhoek valley landscape panorama at Kransberg" class="w-full h-full object-cover" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 mt-4 md:mt-0 md:flex md:gap-5 md:absolute md:right-8 md:bottom-0">
+            <div class="rounded-[14px] overflow-hidden border-4 border-kransberg-surface shadow-lg md:w-44 aspect-[4/5] bg-kransberg-dark">
+              <img src="./images/ritual-fynbos-trail.jpg" alt="Protected mountain fynbos trail corridor" class="w-full h-full object-cover" />
+            </div>
+            <div class="rounded-[14px] overflow-hidden border-4 border-kransberg-surface shadow-lg md:w-44 aspect-[4/5] bg-kransberg-dark">
+              <img src="./images/ritual-terrace-lunch.jpg" alt="Sunlit valley terrace overlooking the fairway" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-10 border-t border-kransberg-hairline grid grid-cols-2 lg:grid-cols-4 gap-8" data-gsap="reveal-text">
+          <div>
+            <p class="font-serif-editorial italic text-4xl sm:text-5xl text-kransberg-ink tracking-[-0.03em]">18</p>
+            <p class="mt-2 text-sm text-kransberg-ink-muted">Championship Holes</p>
+          </div>
+          <div>
+            <p class="font-serif-editorial italic text-4xl sm:text-5xl text-kransberg-ink tracking-[-0.03em]">62%</p>
+            <p class="mt-2 text-sm text-kransberg-ink-muted">Open Fynbos Greenbelt</p>
+          </div>
+          <div>
+            <p class="font-serif-editorial italic text-4xl sm:text-5xl text-kransberg-ink tracking-[-0.03em]">140</p>
+            <p class="mt-2 text-sm text-kransberg-ink-muted">Low Density Stands</p>
+          </div>
+          <div>
+            <p class="font-serif-editorial italic text-4xl sm:text-5xl text-kransberg-ink tracking-[-0.03em]">24/7</p>
+            <p class="mt-2 text-sm text-kransberg-ink-muted">Biometric Stewardship</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: EXPLORE (Expanding Photo-Slice Accordion · Pa1/a6 + Brixsa) -->
+    <section class="kr-section bg-kransberg-base">
+      <div class="kr-container">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-gsap="reveal-text">
+          <div>
+            <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">04 · Daily Rituals</p>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] tracking-[-0.02em] text-kransberg-ink">
+              Daily Rituals Across the <em class="italic">Valley</em>
+            </h2>
+          </div>
+          <p class="text-sm text-kransberg-ink-muted">Click or hover each slice to explore the rhythm of a day.</p>
+        </div>
+
+        <div class="kr-slice-gallery" data-slice-gallery data-gsap="reveal-image">
+          <article class="kr-slice-item is-active" tabindex="0" aria-expanded="true">
+            <img src="./images/course-tee-dawn.jpg" alt="First light golf tee off across dew kissed bentgrass fairways" />
+            <div class="absolute inset-0 kr-scrim-slice" aria-hidden="true"></div>
+            <span class="kr-slice-vertical-label font-mono-tabular">01 Dawn Tee Off</span>
+            <div class="kr-slice-content max-w-md">
+              <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-2">01 · Dawn Tee Off</p>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl">First light rounds before work</h3>
+              <p class="mt-2 text-sm sm:text-base text-kransberg-dark-muted">Walk onto dew kissed bentgrass greens at sunrise and return home for breakfast with the family.</p>
+            </div>
+          </article>
+
+          <article class="kr-slice-item" tabindex="0" aria-expanded="false">
+            <img src="./images/ritual-terrace-lunch.jpg" alt="Sunlit clubhouse terrace dining overlooking the eighteenth green" />
+            <div class="absolute inset-0 kr-scrim-slice" aria-hidden="true"></div>
+            <span class="kr-slice-vertical-label font-mono-tabular">02 Terrace Lunch</span>
+            <div class="kr-slice-content max-w-md">
+              <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-2">02 · Terrace Lunch</p>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl">Long lunches above the eighteenth</h3>
+              <p class="mt-2 text-sm sm:text-base text-kransberg-dark-muted">Seasonal valley produce, local cellar pours, and unhurried conversation beneath shaded sandstone arches.</p>
+            </div>
+          </article>
+
+          <article class="kr-slice-item" tabindex="0" aria-expanded="false">
+            <img src="./images/ritual-fynbos-trail.jpg" alt="Singletrack trail winding through wild olive groves and mountain fynbos" />
+            <div class="absolute inset-0 kr-scrim-slice" aria-hidden="true"></div>
+            <span class="kr-slice-vertical-label font-mono-tabular">03 Olive Trail Cycling</span>
+            <div class="kr-slice-content max-w-md">
+              <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-2">03 · Olive Trail Cycling</p>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl">Fourteen kilometres of quiet trails</h3>
+              <p class="mt-2 text-sm sm:text-base text-kransberg-dark-muted">Mapped running loops and gravel family rides weaving safely through protected wild olive corridors.</p>
+            </div>
+          </article>
+
+          <article class="kr-slice-item" tabindex="0" aria-expanded="false">
+            <img src="./images/ritual-evening-veranda.jpg" alt="Golden hour veranda gathering overlooking quiet mountain fairways" />
+            <div class="absolute inset-0 kr-scrim-slice" aria-hidden="true"></div>
+            <span class="kr-slice-vertical-label font-mono-tabular">04 Sunset Veranda</span>
+            <div class="kr-slice-content max-w-md">
+              <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-on-dark mb-2">04 · Sunset Veranda</p>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl">Golden light on Paarl sandstone</h3>
+              <p class="mt-2 text-sm sm:text-base text-kransberg-dark-muted">Evenings settle quietly as mountain shadow crosses the fairways and lanterns warm every terrace.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: VALIDATE (Dotted-Route Proximity Hotspot Map · Pa5/a21 + Orchard Living) -->
+    <section class="kr-section bg-kransberg-surface">
+      <div class="kr-container">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8" data-gsap="reveal-text">
+          <div>
+            <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">05 · Verified Valley Proximity</p>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.65rem] leading-[1.14] text-kransberg-ink">
+              Close enough to stay connected, <em class="italic">far enough to breathe.</em>
+            </h2>
+          </div>
+          <p class="text-sm text-kransberg-ink-muted">Select any valley pin to inspect verified drive times.</p>
+        </div>
+
+        <div class="relative rounded-[20px] overflow-hidden min-h-[460px] md:min-h-[540px] bg-kransberg-dark" data-hotspot-stage data-gsap="reveal-image">
+          <img src="./images/valley-aerial-map.jpg" alt="Aerial view of Kransberg valley between Paarl and Franschhoek foothills" class="absolute inset-0 w-full h-full object-cover" />
+          <div class="absolute inset-0 kr-scrim-hotspot" aria-hidden="true"></div>
+
+          <!-- Subtle Dotted Route Lines -->
+          <svg class="absolute inset-0 w-full h-full pointer-events-none hidden md:block" viewBox="0 0 1200 540" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M600 265 Q420 190 280 140" stroke="#F6F3EC" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 6" fill="none" />
+            <path d="M600 265 Q760 195 900 145" stroke="#F6F3EC" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 6" fill="none" />
+            <path d="M600 265 Q440 345 320 385" stroke="#F6F3EC" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 6" fill="none" />
+            <path d="M600 265 Q780 355 920 395" stroke="#F6F3EC" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 6" fill="none" />
+          </svg>
+
+          <!-- Center Estate Anchor -->
+          <div class="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-kransberg-dark text-kransberg-base font-serif-editorial text-xs tracking-[0.2em] uppercase absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 border border-kransberg-base/30 shadow-lg">
+            KRANSBERG
+          </div>
+
+          <!-- 4 Interactive Pins -->
+          <button type="button" class="kr-hotspot-pin is-active" style="left: 23%; top: 26%;" data-hotspot-pin aria-pressed="true" data-badge="12 MIN DRIVE" data-title="Franschhoek Village" data-desc="Morning coffee, farm markets, wine estates, and renowned valley dining twelve minutes from the main gate.">
+            <span class="kr-pin-dot"></span><span>FRANSCHHOEK · 12 MIN</span>
+          </button>
+
+          <button type="button" class="kr-hotspot-pin" style="left: 75%; top: 27%;" data-hotspot-pin aria-pressed="false" data-badge="14 MIN DRIVE" data-title="Leading Paarl Schools" data-desc="Direct morning school run to Paarl Boys High, Paarl Girls High, Bridge House, and Gimnasium without city traffic.">
+            <span class="kr-pin-dot"></span><span>PAARL SCHOOLS · 14 MIN</span>
+          </button>
+
+          <button type="button" class="kr-hotspot-pin" style="left: 27%; top: 71%;" data-hotspot-pin aria-pressed="false" data-badge="16 MIN DRIVE" data-title="Paarl Mediclinic &amp; Specialist Care" data-desc="Full private hospital care, family physicians, and pharmacy access within sixteen calm minutes along the valley road.">
+            <span class="kr-pin-dot"></span><span>MEDICLINIC · 16 MIN</span>
+          </button>
+
+          <button type="button" class="kr-hotspot-pin" style="left: 76%; top: 73%;" data-hotspot-pin aria-pressed="false" data-badge="48 MIN DRIVE" data-title="Cape Town International Airport" data-desc="Straight highway access for effortless weekly travel to Johannesburg, Durban, and international flights.">
+            <span class="kr-pin-dot"></span><span>CT INT. AIRPORT · 48 MIN</span>
+          </button>
+
+          <!-- Floating Lower-Left Travertine Detail Card -->
+          <div class="relative md:absolute md:left-7 md:bottom-7 mt-56 md:mt-0 mx-4 mb-4 md:m-0 max-w-sm rounded-[14px] p-6 kr-glass-pill">
+            <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text" data-hotspot-badge>12 MIN DRIVE</p>
+            <h3 class="mt-1.5 font-serif-editorial text-xl text-kransberg-ink" data-hotspot-title>Franschhoek Village</h3>
+            <p class="mt-2 text-sm text-kransberg-ink-muted leading-relaxed" data-hotspot-desc>
+              Morning coffee, farm markets, wine estates, and renowned valley dining twelve minutes from the main gate.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: CONSIDER (Vertical Spine Accordion + R-32 2D Floor Plan Teaser · Pa1/a8 + aY) -->
+    <section class="kr-section bg-kransberg-base">
+      <div class="kr-container">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-gsap="reveal-text">
+          <div>
+            <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">06 · Architectural Collections</p>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.7rem] leading-[1.12] text-kransberg-ink">
+              Homes &amp; Stands Shaped for <em class="italic">Valley Light</em>
+            </h2>
+          </div>
+          <a href="./homes.html#floor-plans" class="kr-btn-outline-light shrink-0">View All 2D Plans &#8594;</a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Left 7 Cols: Numbered Vertical Spine Accordion (01 | 02 | 03) -->
+          <div class="lg:col-span-7 kr-spine-wrap" data-spine-group data-gsap="reveal-image">
+            <article class="kr-spine-panel is-active">
+              <div class="kr-spine-collapsed">
+                <span class="font-mono-tabular text-xs text-kransberg-ochre-text">01</span>
+                <span class="kr-spine-title-vert">Fairway Villas</span>
+              </div>
+              <div class="kr-spine-expanded">
+                <div class="aspect-[16/10] w-full overflow-hidden">
+                  <img src="./images/home-sandstone-veranda.jpg" alt="Fairway Villa with covered sandstone veranda" class="w-full h-full object-cover" />
+                </div>
+                <div class="p-6 flex flex-col justify-between flex-1">
+                  <div>
+                    <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text">01 · Fairway Villas · 310 m&#178;</p>
+                    <h3 class="mt-1.5 font-serif-editorial text-2xl text-kransberg-ink">Three &amp; Four En Suite Bedrooms</h3>
+                    <p class="mt-2 text-sm text-kransberg-ink-muted">Single level sandstone living opening directly onto covered fairway verandas and quiet morning greens. From R8.4M.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="kr-spine-panel">
+              <div class="kr-spine-collapsed">
+                <span class="font-mono-tabular text-xs text-kransberg-ochre-text">02</span>
+                <span class="kr-spine-title-vert">Ridge Homesteads</span>
+              </div>
+              <div class="kr-spine-expanded">
+                <div class="aspect-[16/10] w-full overflow-hidden">
+                  <img src="./images/home-ridge-homestead.jpg" alt="Ridge Homestead framed by mountain amphitheatre and courtyard lawn" class="w-full h-full object-cover" />
+                </div>
+                <div class="p-6 flex flex-col justify-between flex-1">
+                  <div>
+                    <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text">02 · Ridge Homesteads · 445 m&#178;</p>
+                    <h3 class="mt-1.5 font-serif-editorial text-2xl text-kransberg-ink">Generous Mountain Amphitheatre Living</h3>
+                    <p class="mt-2 text-sm text-kransberg-ink-muted">Elevated family homesteads crafted in Paarl sandstone, French oak, and wraparound sheltered lawns. From R13.2M.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="kr-spine-panel">
+              <div class="kr-spine-collapsed">
+                <span class="font-mono-tabular text-xs text-kransberg-ochre-text">03</span>
+                <span class="kr-spine-title-vert">Serviced Golf Stands</span>
+              </div>
+              <div class="kr-spine-expanded">
+                <div class="aspect-[16/10] w-full overflow-hidden">
+                  <img src="./images/course-aerial-holes.jpg" alt="Serviced freehold golf stands beside indigenous fynbos corridors" class="w-full h-full object-cover" />
+                </div>
+                <div class="p-6 flex flex-col justify-between flex-1">
+                  <div>
+                    <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text">03 · Serviced Stands · 950 to 1,450 m&#178;</p>
+                    <h3 class="mt-1.5 font-serif-editorial text-2xl text-kransberg-ink">Freehold Plots With Full Services</h3>
+                    <p class="mt-2 text-sm text-kransberg-ink-muted">Build with our accredited architects under calm valley material guidelines. Borehole, fibre, and solar ready. From R3.1M.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right 5 Cols: R-32 2D Architectural Floor Plan Preview -->
+          <div class="lg:col-span-5 rounded-[14px] bg-kransberg-surface border border-kransberg-hairline p-6 flex flex-col justify-between" data-gsap="reveal-image">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text">2D Architectural Floor Plan Preview</span>
+                <span class="font-mono-tabular text-xs text-kransberg-sage">310.0 m&#178;</span>
+              </div>
+              <a href="./homes.html#floor-plans" class="block rounded-[10px] overflow-hidden border border-kransberg-hairline bg-kransberg-base">
+                <img src="./images/floorplan-fairway-villa.jpg" alt="2D architectural CAD floor plan preview of The Fairway Villa" class="w-full aspect-[4/3] object-cover" />
+              </a>
+              <div class="mt-5 space-y-2 text-sm">
+                <div class="flex justify-between py-1.5 border-b border-kransberg-hairline">
+                  <span class="text-kransberg-ink">Open Living, Dining &amp; Veranda</span>
+                  <span class="font-mono-tabular text-kransberg-ink-muted">114 m&#178;</span>
+                </div>
+                <div class="flex justify-between py-1.5 border-b border-kransberg-hairline">
+                  <span class="text-kransberg-ink">Primary Mountain Suite</span>
+                  <span class="font-mono-tabular text-kransberg-ink-muted">48 m&#178;</span>
+                </div>
+                <div class="flex justify-between py-1.5 border-b border-kransberg-hairline">
+                  <span class="text-kransberg-ink">Double Garage &amp; Golf Cart Bay</span>
+                  <span class="font-mono-tabular text-kransberg-ink-muted">46 m&#178;</span>
+                </div>
+              </div>
+            </div>
+            <a href="./homes.html#floor-plans" class="mt-6 kr-btn-sage w-full text-center">Inspect All Floor Plans &amp; Palettes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: REASSURE (Aerial Fynbos Panorama + Floating Limestone Accordion · Pa1/aZ) -->
+    <section class="relative py-20 lg:py-28 bg-kransberg-dark overflow-hidden">
+      <img src="./images/estate-gatehouse-fynbos.jpg" alt="Kransberg sandstone gatehouse and protected mountain fynbos boundary" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-kransberg-dark/45" aria-hidden="true"></div>
+
+      <div class="relative z-10 kr-container flex justify-end">
+        <div class="w-full max-w-xl rounded-[14px] bg-kransberg-base/95 backdrop-blur-md p-7 sm:p-9 shadow-2xl border border-kransberg-hairline" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-2">07 · Stewardship</p>
+          <h2 class="font-serif-editorial text-2xl sm:text-3xl text-kransberg-ink mb-6">Quiet Everyday Certainty</h2>
+
+          <div data-accordion-group>
+            <div class="kr-accordion-item is-open">
+              <button type="button" class="kr-accordion-trigger" aria-expanded="true">
+                <span class="font-serif-editorial text-base sm:text-lg">24/7 Perimeter &amp; Biometric Access</span>
+                <span class="kr-accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="kr-accordion-body">
+                <div class="kr-accordion-inner pb-5 text-sm text-kransberg-ink-muted leading-relaxed">
+                  Discreet thermal perimeter monitoring, staffed stone gatehouse, and seamless biometric resident access keep every lane peaceful day and night.
+                </div>
+              </div>
+            </div>
+
+            <div class="kr-accordion-item">
+              <button type="button" class="kr-accordion-trigger" aria-expanded="false">
+                <span class="font-serif-editorial text-base sm:text-lg">Private Borehole &amp; Solar Continuity</span>
+                <span class="kr-accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="kr-accordion-body">
+                <div class="kr-accordion-inner pb-5 text-sm text-kransberg-ink-muted leading-relaxed">
+                  Dedicated mountain water filtration, rainwater irrigation dams, and shared solar arrays keep gates, fibre, and clubhouse spaces running smoothly year round.
+                </div>
+              </div>
+            </div>
+
+            <div class="kr-accordion-item">
+              <button type="button" class="kr-accordion-trigger" aria-expanded="false">
+                <span class="font-serif-editorial text-base sm:text-lg">Mature HOA Stewardship</span>
+                <span class="kr-accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="kr-accordion-body">
+                <div class="kr-accordion-inner pb-5 text-sm text-kransberg-ink-muted leading-relaxed">
+                  Transparent reserve funding and clear natural material guidelines protect architectural harmony and long term property value across every pocket.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08: TRUST (2-Column Spacious Borderless Editorial Portraits · Pa1/aG) -->
+    <section class="kr-section bg-kransberg-base">
+      <div class="kr-container">
+        <div class="mb-10" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">08 · Resident Perspectives</p>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-ink">Lived Moments Across the <em class="italic">Valley</em></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <figure data-gsap="reveal-image">
+            <div class="rounded-[14px] overflow-hidden aspect-[4/3] bg-kransberg-surface">
+              <img src="./images/resident-portrait-couple.jpg" alt="Residents walking with morning coffee along the wild olive fairway path" class="w-full h-full object-cover" />
+            </div>
+            <blockquote class="mt-6 font-serif-editorial italic text-xl sm:text-2xl leading-relaxed text-kransberg-ink">
+              &ldquo;Morning rounds before work changed the pace of our week. I am home on the veranda before the school run begins.&rdquo;
+            </blockquote>
+            <figcaption class="mt-3 text-sm text-kransberg-ink-muted">Pieter &amp; Annelize V. · Residents, Fairway North</figcaption>
+          </figure>
+
+          <figure data-gsap="reveal-image">
+            <div class="rounded-[14px] overflow-hidden aspect-[4/3] bg-kransberg-surface">
+              <img src="./images/valley-cycling.jpg" alt="Semigrating family enjoying shaded afternoon trails inside Kransberg" class="w-full h-full object-cover" />
+            </div>
+            <blockquote class="mt-6 font-serif-editorial italic text-xl sm:text-2xl leading-relaxed text-kransberg-ink">
+              &ldquo;Our children cycle to the olive trail without a second thought. You feel the mountain calm the moment you pass the gate.&rdquo;
+            </blockquote>
+            <figcaption class="mt-3 text-sm text-kransberg-ink-muted">Claire &amp; Thomas M. · Semigrating Family, Ridge Lane</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09: ACT (#enquire · Strict 5-Step One-Question-at-a-Time Private Visit Flow · R-26 / R-38) -->
+    <section id="enquire" class="relative py-24 lg:py-32 bg-kransberg-dark overflow-hidden">
+      <img src="./images/ritual-evening-veranda.jpg" alt="Golden hour evening veranda overlooking quiet Kransberg fairways" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 kr-scrim-evening" aria-hidden="true"></div>
+
+      <div class="relative z-10 kr-container">
+        <div class="max-w-2xl mx-auto text-center" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-3">Private Visit Enquiry</p>
+
+          <form data-enquire-form novalidate class="mt-4">
+            <div data-enquire-shell>
+              <!-- Progress Indicator -->
+              <div class="flex items-center justify-center gap-3 mb-8">
+                <span class="font-mono-tabular text-xs tracking-[0.14em] text-kransberg-dark-muted" data-enquire-progress>STEP 1 OF 5</span>
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="w-2 h-2 rounded-full bg-kransberg-base" data-step-dot></span>
+                  <span class="w-2 h-2 rounded-full bg-kransberg-base" data-step-dot></span>
+                  <span class="w-2 h-2 rounded-full bg-kransberg-base" data-step-dot></span>
+                  <span class="w-2 h-2 rounded-full bg-kransberg-base" data-step-dot></span>
+                  <span class="w-2 h-2 rounded-full bg-kransberg-base" data-step-dot></span>
+                </div>
+              </div>
+
+              <!-- STEP 1: Lifestyle Interest -->
+              <div class="kr-enquire-step is-active" data-step="1">
+                <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-base leading-tight">
+                  What draws you most to life at <em class="italic">Kransberg?</em>
+                </h2>
+                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                  <button type="button" class="kr-choice-pill" data-choice-journey="Golf &amp; Club Living" aria-pressed="false">Golf &amp; Club Living</button>
+                  <button type="button" class="kr-choice-pill" data-choice-journey="Family &amp; Valley Trails" aria-pressed="false">Family &amp; Valley Trails</button>
+                  <button type="button" class="kr-choice-pill" data-choice-journey="Homes &amp; Floor Plans" aria-pressed="false">Homes &amp; Floor Plans</button>
+                  <button type="button" class="kr-choice-pill" data-choice-journey="Clubhouse &amp; Wellness" aria-pressed="false">Clubhouse &amp; Wellness</button>
+                </div>
+              </div>
+
+              <!-- STEP 2: Preferred Visit Window (Pa5/a28 Frosted Pills) -->
+              <div class="kr-enquire-step" data-step="2">
+                <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-base leading-tight">
+                  When would you like to visit the <em class="italic">valley?</em>
+                </h2>
+                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                  <button type="button" class="kr-choice-pill" data-choice-window="This Week" aria-pressed="false">This Week</button>
+                  <button type="button" class="kr-choice-pill" data-choice-window="Next Month" aria-pressed="false">Next Month</button>
+                  <button type="button" class="kr-choice-pill" data-choice-window="Flexible" aria-pressed="false">Flexible</button>
+                </div>
+              </div>
+
+              <!-- STEP 3: Home or Stand Interest -->
+              <div class="kr-enquire-step" data-step="3">
+                <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-base leading-tight">
+                  Which residence option fits your <em class="italic">plans?</em>
+                </h2>
+                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                  <button type="button" class="kr-choice-pill" data-choice-residence="Fairway Villa" aria-pressed="false">Fairway Villa</button>
+                  <button type="button" class="kr-choice-pill" data-choice-residence="Ridge Homestead" aria-pressed="false">Ridge Homestead</button>
+                  <button type="button" class="kr-choice-pill" data-choice-residence="Serviced Golf Stand" aria-pressed="false">Serviced Golf Stand</button>
+                  <button type="button" class="kr-choice-pill" data-choice-residence="Simply Exploring" aria-pressed="false">Simply Exploring</button>
+                </div>
+              </div>
+
+              <!-- STEP 4: Single Input — Name ONLY (R-26 / R-38) -->
+              <div class="kr-enquire-step" data-step="4">
+                <label for="enquire-name" class="block font-serif-editorial text-3xl sm:text-4xl text-kransberg-base leading-tight">
+                  What is your <em class="italic">name?</em>
+                </label>
+                <div class="mt-8 flex justify-center">
+                  <input id="enquire-name" name="visitorName" type="text" autocomplete="name" placeholder="Your full name" class="kr-enquire-input text-center" />
+                </div>
+              </div>
+
+              <!-- STEP 5: Single Input — WhatsApp or Email ONLY (R-26 / R-38) -->
+              <div class="kr-enquire-step" data-step="5">
+                <label for="enquire-contact" class="block font-serif-editorial text-3xl sm:text-4xl text-kransberg-base leading-tight">
+                  Best WhatsApp number or <em class="italic">email?</em>
+                </label>
+                <div class="mt-8 flex justify-center">
+                  <input id="enquire-contact" name="visitorContact" type="text" autocomplete="email" placeholder="082 555 0194 or name@email.co.za" class="kr-enquire-input text-center" />
+                </div>
+              </div>
+
+              <p class="mt-4 min-h-[1.25rem] text-sm text-kransberg-ochre-on-dark" data-enquire-error aria-live="polite"></p>
+
+              <!-- Navigation Controls -->
+              <div class="mt-6 flex items-center justify-center gap-4">
+                <button type="button" class="kr-btn-outline-dark" data-enquire-back style="visibility: hidden;">&#8592; Back</button>
+                <button type="button" class="kr-btn-light" data-enquire-next>Continue &#8594;</button>
+                <button type="submit" class="kr-btn-light" data-enquire-submit style="display: none;">Request Private Visit</button>
+              </div>
+            </div>
+
+            <!-- Calm Borderless Post-Submit Confirmation (Zero Boxed Desk Briefs) -->
+            <div data-enquire-success style="display: none;" class="py-6 text-center">
+              <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-3">Visit Request Received</p>
+              <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-base">
+                Thank you, <span data-summary-name>Guest</span>.
+              </h2>
+              <p class="mt-4 text-base text-kransberg-dark-muted max-w-xl mx-auto leading-relaxed">
+                Our Kransberg Accredited Sales Desk has noted your preference for <strong class="text-kransberg-base font-medium" data-summary-journey></strong> and will confirm your private gate entry shortly.
+              </p>
+              <div class="mt-8 pt-6 border-t border-kransberg-base/20 grid grid-cols-1 sm:grid-cols-3 gap-6 text-left max-w-2xl mx-auto">
+                <div>
+                  <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">01 · Gate Timing</p>
+                  <p class="mt-1 text-sm text-kransberg-base">Window: <span data-summary-window></span>. Digital visitor PIN issued the morning of arrival.</p>
+                </div>
+                <div>
+                  <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">02 · Residence Dossier</p>
+                  <p class="mt-1 text-sm text-kransberg-base">Prepared for <span data-summary-residence></span> with current levy and club notes.</p>
+                </div>
+                <div>
+                  <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">03 · Valley Itinerary</p>
+                  <p class="mt-1 text-sm text-kransberg-base">Coffee on the clubhouse terrace followed by a calm estate tour.</p>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Curtain Footer (Pa3/a1J + Brixsa) -->
+  <footer class="bg-kransberg-dark text-kransberg-base overflow-hidden">
+    <!-- Golden Hour Closing Band -->
+    <div class="relative py-20 md:py-24 overflow-hidden">
+      <img src="./images/hero-dawn-fairway.jpg" alt="Golden hour light across the Kransberg mountain fairways" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 kr-scrim-footer-banner" aria-hidden="true"></div>
+      <div class="relative z-10 kr-container text-center">
+        <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-3">Golden Hour Invitation</p>
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-base">Walk the Fairways at Dawn</h2>
+        <div class="mt-7">
+          <a href="./index.html#enquire" class="kr-btn-light">Schedule a Private Estate Visit</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4-Column Footer Grid -->
+    <div class="kr-container pt-14 pb-10 border-t border-kransberg-hairline-dark">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-sm">
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Kransberg Estate</p>
+          <p class="text-kransberg-dark-muted leading-relaxed">Paarl &amp; Franschhoek Foothills<br />Western Cape, South Africa<br />Gatehouse: Daily 06:00 to 20:00</p>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Lifestyle</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./the-course.html" class="hover:text-kransberg-base transition-colors">The Course</a></li>
+            <li><a href="./valley-living.html" class="hover:text-kransberg-base transition-colors">Valley Living</a></li>
+            <li><a href="./clubhouse.html" class="hover:text-kransberg-base transition-colors">The Clubhouse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Residences</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./homes.html" class="hover:text-kransberg-base transition-colors">Homes &amp; Stands</a></li>
+            <li><a href="./homes.html#floor-plans" class="hover:text-kransberg-base transition-colors">2D Floor Plans &amp; Schedules</a></li>
+            <li><a href="./index.html#enquire" class="hover:text-kransberg-base transition-colors">Private Visit Enquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Stewardship</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./governance.html" class="hover:text-kransberg-base transition-colors">Governance &amp; HOA</a></li>
+            <li><a href="./governance.html#resident-office" class="hover:text-kransberg-base transition-colors">Resident Portal &amp; Office</a></li>
+            <li><a href="./governance.html#guidelines" class="hover:text-kransberg-base transition-colors">Architectural Guidelines</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-kransberg-hairline-dark flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-kransberg-dark-muted">
+        <span>&#169; 2026 Kransberg Golf &amp; Country Estate. All rights reserved.</span>
+        <span>Private Viewing by Appointment Only</span>
+      </div>
+    </div>
+
+    <div class="kr-watermark-footer" aria-hidden="true">KRANSBERG</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

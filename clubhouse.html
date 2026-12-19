@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Clubhouse &amp; Wellness | Kransberg Golf &amp; Country Estate</title>
+  <meta name="description" content="Terrace dining, local wine cellar, 25m infinity lap pool, tennis and padel, and cedar recovery spa at The Clubhouse, Kransberg Golf &amp; Country Estate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kransberg: {
+              base: '#F6F3EC',
+              surface: '#EAE4D8',
+              ink: '#1E2220',
+              'ink-muted': '#4E5752',
+              dark: '#1E2220',
+              'dark-muted': '#C8CDC9',
+              sage: '#3D5245',
+              'sage-hover': '#2E3F35',
+              'sage-on-dark': '#8BA895',
+              ochre: '#9B6B43',
+              'ochre-text': '#7A512E',
+              'ochre-on-dark': '#D4A77E',
+              hairline: '#D6CEC0',
+              'hairline-dark': '#333A36',
+              sandstone: '#CFC4B2',
+              oak: '#A67C52'
+            }
+          },
+          fontFamily: {
+            serif: ['Libre Baskerville', 'Georgia', 'serif'],
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            mono: ['IBM Plex Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-kransberg-base text-kransberg-ink font-sans antialiased">
+
+  <!-- Global Navigation -->
+  <header class="kr-header" data-theme="dark-hero">
+    <div class="kr-container flex items-center justify-between h-20">
+      <a href="./index.html" class="font-serif-editorial text-lg tracking-[0.22em] uppercase">KRANSBERG</a>
+      <nav class="hidden lg:flex items-center gap-9" aria-label="Primary estate navigation">
+        <a href="./the-course.html" class="kr-nav-link">The Course</a>
+        <a href="./valley-living.html" class="kr-nav-link">Valley Living</a>
+        <a href="./homes.html" class="kr-nav-link">Homes &amp; Stands</a>
+        <a href="./clubhouse.html" class="kr-nav-link" aria-current="page">The Clubhouse</a>
+      </nav>
+      <div class="hidden lg:flex items-center">
+        <a href="./index.html#enquire" class="kr-btn-sage">Book a Private Visit</a>
+      </div>
+      <button type="button" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-current/30" data-drawer-open aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="kr-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="kr-mobile-drawer" aria-label="Mobile navigation">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-kransberg-hairline">
+        <span class="font-serif-editorial text-base tracking-[0.22em] uppercase">KRANSBERG</span>
+        <button type="button" class="w-10 h-10 rounded-full border border-kransberg-hairline inline-flex items-center justify-center" data-drawer-close aria-label="Close menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-5 pt-8">
+        <a href="./the-course.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>The Course</a>
+        <a href="./valley-living.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>Valley Living</a>
+        <a href="./homes.html" class="font-serif-editorial text-2xl text-kransberg-ink" data-drawer-close>Homes &amp; Stands</a>
+        <a href="./clubhouse.html" class="font-serif-editorial text-2xl text-kransberg-sage" data-drawer-close>The Clubhouse</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-kransberg-hairline">
+      <a href="./index.html?journey=clubhouse#enquire" class="kr-btn-sage w-full text-center" data-drawer-close>Book a Private Visit</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- SECTION 01: MINIMAL POOL & TERRACE HERO (Pa4/a1U) -->
+    <section class="relative min-h-[85svh] flex items-center justify-center bg-kransberg-dark overflow-hidden">
+      <img src="./images/clubhouse-pool-terrace.jpg" alt="Sunlit stone edged lap pool and sandstone terrace overlooking the valley" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 kr-scrim-hero" aria-hidden="true"></div>
+      <div class="relative z-10 kr-container text-center max-w-3xl pt-20" data-gsap="reveal-text">
+        <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">01 · The Clubhouse &amp; Wellness</p>
+        <h1 class="font-serif-editorial text-4xl sm:text-5xl lg:text-[3.9rem] leading-[1.1] text-kransberg-base">
+          A warm daily gathering place overlooking the <em class="italic">valley</em>
+        </h1>
+      </div>
+    </section>
+
+    <!-- SECTION 02: INTERACTIVE CLUBHOUSE SPACES VERTICAL PILL STAGE (Pa1/a1Y + Orchard Living) -->
+    <section class="kr-section bg-kransberg-base">
+      <div class="kr-container" data-club-stage>
+        <div class="mb-8" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">02 · Interactive Clubhouse Spaces</p>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-ink">From First Coffee to <em class="italic">Evening Pours</em></h2>
+        </div>
+
+        <div class="relative rounded-[20px] overflow-hidden min-h-[520px] flex flex-col justify-between p-6 sm:p-10 bg-kransberg-dark" data-gsap="reveal-image">
+          <img src="./images/ritual-terrace-lunch.jpg" alt="Valley Kitchen and shaded sandstone dining terrace" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-500" data-club-img />
+          <div class="absolute inset-0 kr-scrim-hero" aria-hidden="true"></div>
+
+          <!-- Centered Frosted-Glass Vertical Pill Selector -->
+          <div class="relative z-10 my-auto mx-auto w-full max-w-xs rounded-[18px] p-3 kr-glass-pill flex flex-col gap-1.5" role="group" aria-label="Explore clubhouse spaces">
+            <button type="button" class="kr-pill-btn is-active w-full text-center font-mono-tabular text-xs uppercase tracking-[0.12em]" data-club-btn aria-pressed="true" data-img="./images/ritual-terrace-lunch.jpg" data-title="Valley Kitchen &amp; Terrace" data-desc="Seasonal Boland produce, wood fired flatbreads, and long sunlit lunches overlooking the eighteenth green.">Valley Kitchen</button>
+            <button type="button" class="kr-pill-btn w-full text-center font-mono-tabular text-xs uppercase tracking-[0.12em]" data-club-btn aria-pressed="false" data-img="./images/ritual-evening-veranda.jpg" data-title="Private Wine Cellar" data-desc="Curated Paarl and Franschhoek vintages with private resident lockers and fireside tasting tables.">Wine Cellar</button>
+            <button type="button" class="kr-pill-btn w-full text-center font-mono-tabular text-xs uppercase tracking-[0.12em]" data-club-btn aria-pressed="false" data-img="./images/clubhouse-wellness-spa.jpg" data-title="Movement Studio" data-desc="Sunlit reformer pilates, guided mobility sessions, and mountain facing strength conditioning.">Movement Studio</button>
+            <button type="button" class="kr-pill-btn w-full text-center font-mono-tabular text-xs uppercase tracking-[0.12em]" data-club-btn aria-pressed="false" data-img="./images/home-interior-suite.jpg" data-title="Cedar Recovery Spa" data-desc="Quiet treatment rooms, cedar sauna, and botanical recovery therapies tucked beside indigenous fynbos.">Recovery Spa</button>
+            <button type="button" class="kr-pill-btn w-full text-center font-mono-tabular text-xs uppercase tracking-[0.12em]" data-club-btn aria-pressed="false" data-img="./images/clubhouse-pool-terrace.jpg" data-title="25m Heated Lap Pool" data-desc="Calm dawn lengths facing the sandstone ridge, paired with shaded family loungers in summer.">25m Lap Pool</button>
+          </div>
+
+          <div class="relative z-10 mt-6 max-w-xl text-kransberg-base">
+            <h3 class="font-serif-editorial text-2xl sm:text-3xl" data-club-title>Valley Kitchen &amp; Terrace</h3>
+            <p class="mt-2 text-sm sm:text-base text-kransberg-dark-muted" data-club-desc>
+              Seasonal Boland produce, wood fired flatbreads, and long sunlit lunches overlooking the eighteenth green.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: 4-COLUMN PORTRAIT WELLNESS & ACTIVE CLUB CARDS (Pa1/aU) -->
+    <section class="kr-section bg-kransberg-surface">
+      <div class="kr-container">
+        <div class="mb-10" data-gsap="reveal-text">
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">03 · Wellness &amp; Active Club</p>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-ink">Movement, Recovery &amp; <em class="italic">Daily Rhythm</em></h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" data-gsap="reveal-image">
+          <article class="relative rounded-[14px] overflow-hidden aspect-[3/4] bg-kransberg-dark">
+            <img src="./images/clubhouse-wellness-spa.jpg" alt="Floodlit tennis and padel courts framed by mountain peaks" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <span class="absolute top-4 right-4 w-9 h-9 rounded-full kr-glass-pill flex items-center justify-center text-sm" aria-hidden="true">&#8599;</span>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">Evening Social</p>
+              <h3 class="font-serif-editorial text-xl mt-1">Tennis &amp; Padel</h3>
+            </div>
+          </article>
+
+          <article class="relative rounded-[14px] overflow-hidden aspect-[3/4] bg-kransberg-dark">
+            <img src="./images/home-interior-living.jpg" alt="Sunlit movement studio with oak floors and valley views" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <span class="absolute top-4 right-4 w-9 h-9 rounded-full kr-glass-pill flex items-center justify-center text-sm" aria-hidden="true">&#8599;</span>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">Guided Classes</p>
+              <h3 class="font-serif-editorial text-xl mt-1">Movement Studio</h3>
+            </div>
+          </article>
+
+          <article class="relative rounded-[14px] overflow-hidden aspect-[3/4] bg-kransberg-dark">
+            <img src="./images/clubhouse-pool-terrace.jpg" alt="Heated 25 metre lap pool overlooking fynbos ridge" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <span class="absolute top-4 right-4 w-9 h-9 rounded-full kr-glass-pill flex items-center justify-center text-sm" aria-hidden="true">&#8599;</span>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">Year Round</p>
+              <h3 class="font-serif-editorial text-xl mt-1">Lap Swimming</h3>
+            </div>
+          </article>
+
+          <article class="relative rounded-[14px] overflow-hidden aspect-[3/4] bg-kransberg-dark">
+            <img src="./images/home-interior-suite.jpg" alt="Cedar sauna and calm spa treatment rooms" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 kr-scrim-pillar" aria-hidden="true"></div>
+            <span class="absolute top-4 right-4 w-9 h-9 rounded-full kr-glass-pill flex items-center justify-center text-sm" aria-hidden="true">&#8599;</span>
+            <div class="absolute inset-x-5 bottom-5 text-kransberg-base">
+              <p class="font-mono-tabular text-[11px] uppercase tracking-[0.12em] text-kransberg-ochre-on-dark">Quiet Rest</p>
+              <h3 class="font-serif-editorial text-xl mt-1">Recovery Spa</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: STAGGERED 3-PORTRAIT COMMUNITY STRIP (Pa1/aU) -->
+    <section class="kr-section bg-kransberg-base">
+      <div class="kr-container">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12" data-gsap="reveal-text">
+          <div>
+            <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">04 · Community Gatherings</p>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-ink">Seasonal Harvest &amp; <em class="italic">Terrace Evenings</em></h2>
+          </div>
+          <p class="text-sm text-kransberg-ink-muted">Quarterly resident table dinners and relaxed weekend mornings.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start" data-gsap="reveal-image">
+          <figure class="md:mt-8">
+            <div class="rounded-[14px] overflow-hidden aspect-[4/3] bg-kransberg-surface">
+              <img src="./images/clubhouse-harvest-table.jpg" alt="Autumn long table harvest dinner on the clubhouse lawn" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 font-serif-editorial text-lg text-kransberg-ink">Long Table Harvest Dinners</figcaption>
+          </figure>
+
+          <figure>
+            <div class="rounded-[14px] overflow-hidden aspect-[4/5] bg-kransberg-surface">
+              <img src="./images/ritual-evening-veranda.jpg" alt="Resident wine tasting evenings in the sandstone cellar" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 font-serif-editorial text-lg text-kransberg-ink">Winemaker Cellar Evenings</figcaption>
+          </figure>
+
+          <figure class="md:mt-12">
+            <div class="rounded-[14px] overflow-hidden aspect-[4/3] bg-kransberg-surface">
+              <img src="./images/ritual-terrace-lunch.jpg" alt="Sunday afternoon acoustic music on the sunlit terrace" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 font-serif-editorial text-lg text-kransberg-ink">Sunday Terrace Afternoons</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: BORDERLESS HOSPITALITY HOURS DIRECTORY (Original Design) -->
+    <section class="kr-section bg-kransberg-surface border-t border-kransberg-hairline">
+      <div class="kr-container max-w-4xl" data-gsap="reveal-text">
+        <p class="font-mono-tabular text-xs uppercase tracking-[0.14em] text-kransberg-ochre-text mb-3">05 · Hospitality Hours &amp; Guest Access</p>
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl text-kransberg-ink mb-10">Open Daily for Residents &amp; <em class="italic">Accompanied Guests</em></h2>
+
+        <div class="border-t border-kransberg-hairline divide-y divide-kransberg-hairline">
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="font-serif-editorial text-lg text-kransberg-ink">Valley Kitchen &amp; Terrace</span>
+            <span class="font-mono-tabular text-sm text-kransberg-ink-muted">Daily · 07:00 to 21:30</span>
+          </div>
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="font-serif-editorial text-lg text-kransberg-ink">Movement Studio &amp; 25m Lap Pool</span>
+            <span class="font-mono-tabular text-sm text-kransberg-ink-muted">Daily · 05:30 to 20:00</span>
+          </div>
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="font-serif-editorial text-lg text-kransberg-ink">Wine Cellar &amp; Private Dining</span>
+            <span class="font-mono-tabular text-sm text-kransberg-ink-muted">Thursday to Sunday · By Member Reservation</span>
+          </div>
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="font-serif-editorial text-lg text-kransberg-ink">Pro Shop &amp; Halfway House</span>
+            <span class="font-mono-tabular text-sm text-kransberg-ink-muted">Daily · 06:00 to 18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: SUNSET TERRACE CTA (Pa3/a1J) -->
+    <section class="relative py-24 bg-kransberg-dark overflow-hidden">
+      <img src="./images/ritual-terrace-lunch.jpg" alt="Golden hour coffee and hospitality on the Kransberg clubhouse terrace" class="absolute inset-0 w-full h-full object-cover opacity-45" />
+      <div class="relative z-10 kr-container text-center" data-gsap="reveal-text">
+        <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-3">06 · Terrace Hospitality</p>
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-5xl text-kransberg-base">Join Us for Coffee on the Clubhouse Terrace</h2>
+        <div class="mt-8">
+          <a href="./index.html?journey=clubhouse#enquire" class="kr-btn-light">Book a Clubhouse Visit</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="bg-kransberg-dark text-kransberg-base overflow-hidden border-t border-kransberg-hairline-dark">
+    <div class="kr-container pt-14 pb-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-sm">
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Kransberg Estate</p>
+          <p class="text-kransberg-dark-muted leading-relaxed">Paarl &amp; Franschhoek Foothills<br />Western Cape, South Africa<br />Gatehouse: Daily 06:00 to 20:00</p>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Lifestyle</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./the-course.html" class="hover:text-kransberg-base transition-colors">The Course</a></li>
+            <li><a href="./valley-living.html" class="hover:text-kransberg-base transition-colors">Valley Living</a></li>
+            <li><a href="./clubhouse.html" class="hover:text-kransberg-base transition-colors">The Clubhouse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Residences</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./homes.html" class="hover:text-kransberg-base transition-colors">Homes &amp; Stands</a></li>
+            <li><a href="./homes.html#floor-plans" class="hover:text-kransberg-base transition-colors">2D Floor Plans &amp; Schedules</a></li>
+            <li><a href="./index.html#enquire" class="hover:text-kransberg-base transition-colors">Private Visit Enquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-mono-tabular text-xs uppercase tracking-[0.16em] text-kransberg-ochre-on-dark mb-4">Stewardship</p>
+          <ul class="space-y-2.5 text-kransberg-dark-muted">
+            <li><a href="./governance.html" class="hover:text-kransberg-base transition-colors">Governance &amp; HOA</a></li>
+            <li><a href="./governance.html#resident-office" class="hover:text-kransberg-base transition-colors">Resident Portal &amp; Office</a></li>
+            <li><a href="./governance.html#guidelines" class="hover:text-kransberg-base transition-colors">Architectural Guidelines</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-6 border-t border-kransberg-hairline-dark flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-kransberg-dark-muted">
+        <span>&#169; 2026 Kransberg Golf &amp; Country Estate. All rights reserved.</span>
+        <span>Private Viewing by Appointment Only</span>
+      </div>
+    </div>
+    <div class="kr-watermark-footer" aria-hidden="true">KRANSBERG</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

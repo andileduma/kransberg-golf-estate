@@ -1,0 +1,395 @@
+{
+  "project": "Kransberg Golf & Country Estate",
+  "gate": "Gate 3A — Design Tokens & Visual Identity",
+  "workflow": "Ridgeline Staged Website Build Workflow (R-54)",
+  "aesthetic_signature": "Mountain Valley Parkland & Sandstone Limestone",
+  "source_documents": {
+    "gate0b_brief": "C:/Users/andil/OpenBot/Shared/KRANSBERG_GATE0B_BLUEPRINT_BRIEF.md",
+    "gate1_sitemap": "C:/Users/andil/OpenBot/Shared/KRANSBERG_GATE1_SITEMAP.md",
+    "gate2_wireframes_dir": "C:/Users/andil/OpenBot/Shared/wireframes/kransberg-gate2/",
+    "section_pattern_log": "C:/Users/andil/OpenBot/Shared/SECTION_PATTERN_LOG.md"
+  },
+  "core_five_color_palette": {
+    "base": {
+      "hex": "#F6F3EC",
+      "name": "Warm Sandstone Limestone",
+      "role": "Primary page canvas and light text on dark/sage surfaces"
+    },
+    "surface": {
+      "hex": "#EAE4D8",
+      "name": "Sunlit Travertine Cream",
+      "role": "Secondary tonal surface, R-32 floor-plan bands, subtle section rhythm"
+    },
+    "ink": {
+      "hex": "#1E2220",
+      "name": "Deep Kransberg Charcoal Slate",
+      "role": "Primary typography ink and evening/footer dark anchor surface"
+    },
+    "accent": {
+      "hex": "#3D5245",
+      "name": "Mountain Fynbos Sage",
+      "role": "Primary accent, pill CTA backgrounds, active states, and sage emphasis"
+    },
+    "accent_secondary": {
+      "hex": "#9B6B43",
+      "name": "Burnished Sandstone Ochre",
+      "role": "Secondary warm accent (graphical, hairlines, icons, large display >= 24px only)"
+    }
+  },
+  "theme": {
+    "colors": {
+      "base": "#F6F3EC",
+      "surface": "#EAE4D8",
+      "dark_anchor": "#1E2220",
+      "ink": "#1E2220",
+      "ink_muted": "#4E5752",
+      "accent": "#3D5245",
+      "accent_hover": "#2E3F35",
+      "accent_on_dark": "#8BA895",
+      "accent_secondary": "#9B6B43",
+      "accent_secondary_text_light": "#7A512E",
+      "accent_secondary_on_dark": "#D4A77E",
+      "hairline": "#D6CEC0",
+      "dark_muted": "#C8CDC9",
+      "dark_hairline": "#333A36",
+      "frosted_limestone": "rgba(246, 243, 236, 0.88)",
+      "frosted_travertine": "rgba(234, 228, 216, 0.90)",
+      "frosted_dark_glass": "rgba(30, 34, 32, 0.62)",
+      "material_swatches": {
+        "paarl_honed_sandstone": {
+          "hex": "#CFC4B2",
+          "label": "Paarl Honed Sandstone",
+          "finish": "hand-dressed-matte-sandstone",
+          "overlay_text_allowed": false
+        },
+        "natural_french_oak": {
+          "hex": "#A67C52",
+          "label": "Natural French Oak",
+          "finish": "wire-brushed-natural-oak-timber",
+          "overlay_text_allowed": false
+        },
+        "mineral_limewash_plaster": {
+          "hex": "#EAE4D8",
+          "label": "Mineral Limewash Plaster",
+          "finish": "hand-troweled-mineral-lime-plaster",
+          "overlay_text_allowed": false
+        }
+      },
+      "scrims": {
+        "hero_dawn_fairway": "linear-gradient(180deg, rgba(30, 34, 32, 0.34) 0%, rgba(30, 34, 32, 0.14) 44%, rgba(30, 34, 32, 0.74) 100%)",
+        "pillar_card_bottom": "linear-gradient(180deg, rgba(30, 34, 32, 0.06) 0%, rgba(30, 34, 32, 0.20) 52%, rgba(30, 34, 32, 0.78) 100%)",
+        "dark_slate_split_banner": "linear-gradient(90deg, rgba(30, 34, 32, 0.86) 0%, rgba(30, 34, 32, 0.64) 52%, rgba(30, 34, 32, 0.24) 100%)",
+        "photo_slice_active": "linear-gradient(180deg, rgba(30, 34, 32, 0.08) 0%, rgba(30, 34, 32, 0.18) 54%, rgba(30, 34, 32, 0.76) 100%)",
+        "valley_hotspot_edge": "linear-gradient(180deg, rgba(30, 34, 32, 0.18) 0%, rgba(30, 34, 32, 0.10) 50%, rgba(30, 34, 32, 0.54) 100%)",
+        "evening_enquire_canvas": "linear-gradient(90deg, rgba(30, 34, 32, 0.84) 0%, rgba(30, 34, 32, 0.62) 56%, rgba(30, 34, 32, 0.34) 100%)",
+        "golden_hour_footer_banner": "linear-gradient(180deg, rgba(30, 34, 32, 0.14) 0%, rgba(30, 34, 32, 0.42) 60%, rgba(30, 34, 32, 0.88) 100%)"
+      },
+      "contrast_verification": {
+        "standard": "WCAG 2.1 AA+",
+        "verified_method": "Exact sRGB relative luminance calculation",
+        "pairings": {
+          "ink_on_base": { "foreground": "#1E2220", "background": "#F6F3EC", "ratio": "14.52:1", "status": "AAA" },
+          "ink_on_surface": { "foreground": "#1E2220", "background": "#EAE4D8", "ratio": "12.71:1", "status": "AAA" },
+          "ink_muted_on_base": { "foreground": "#4E5752", "background": "#F6F3EC", "ratio": "6.75:1", "status": "AA+" },
+          "ink_muted_on_surface": { "foreground": "#4E5752", "background": "#EAE4D8", "ratio": "5.90:1", "status": "AA+" },
+          "accent_on_base": { "foreground": "#3D5245", "background": "#F6F3EC", "ratio": "7.61:1", "status": "AAA" },
+          "accent_on_surface": { "foreground": "#3D5245", "background": "#EAE4D8", "ratio": "6.66:1", "status": "AA+" },
+          "base_on_accent": { "foreground": "#F6F3EC", "background": "#3D5245", "ratio": "7.61:1", "status": "AAA" },
+          "base_on_accent_hover": { "foreground": "#F6F3EC", "background": "#2E3F35", "ratio": "10.09:1", "status": "AAA" },
+          "accent_secondary_text_light_on_base": { "foreground": "#7A512E", "background": "#F6F3EC", "ratio": "6.23:1", "status": "AA+" },
+          "accent_secondary_text_light_on_surface": { "foreground": "#7A512E", "background": "#EAE4D8", "ratio": "5.45:1", "status": "AA+" },
+          "accent_secondary_raw_on_base": { "foreground": "#9B6B43", "background": "#F6F3EC", "ratio": "4.14:1", "status": "AA_LARGE_AND_GRAPHICAL_ONLY" },
+          "accent_secondary_raw_on_surface": { "foreground": "#9B6B43", "background": "#EAE4D8", "ratio": "3.62:1", "status": "AA_LARGE_AND_GRAPHICAL_ONLY" },
+          "base_on_dark_anchor": { "foreground": "#F6F3EC", "background": "#1E2220", "ratio": "14.52:1", "status": "AAA" },
+          "surface_on_dark_anchor": { "foreground": "#EAE4D8", "background": "#1E2220", "ratio": "12.71:1", "status": "AAA" },
+          "dark_muted_on_dark_anchor": { "foreground": "#C8CDC9", "background": "#1E2220", "ratio": "9.99:1", "status": "AAA" },
+          "accent_secondary_on_dark": { "foreground": "#D4A77E", "background": "#1E2220", "ratio": "7.38:1", "status": "AAA" },
+          "ink_on_accent_secondary_on_dark": { "foreground": "#1E2220", "background": "#D4A77E", "ratio": "7.38:1", "status": "AAA" },
+          "accent_on_dark": { "foreground": "#8BA895", "background": "#1E2220", "ratio": "6.23:1", "status": "AA+" }
+        },
+        "button_rules": {
+          "primary_sage_pill": { "bg": "#3D5245", "text": "#F6F3EC", "hover_bg": "#2E3F35", "hover_text": "#F6F3EC" },
+          "primary_on_dark_pill": { "bg": "#F6F3EC", "text": "#1E2220", "hover_bg": "#EAE4D8", "hover_text": "#1E2220" },
+          "outline_light_canvas": { "bg": "transparent", "border": "1px solid #3D5245", "text": "#3D5245", "hover_bg": "#3D5245", "hover_text": "#F6F3EC" },
+          "outline_ochre_light_canvas": { "bg": "transparent", "border": "1px solid #9B6B43", "text": "#7A512E", "hover_bg": "#3D5245", "hover_text": "#F6F3EC" },
+          "outline_dark_canvas": { "bg": "transparent", "border": "1px solid #D4A77E", "text": "#F6F3EC", "hover_bg": "#D4A77E", "hover_text": "#1E2220" },
+          "frosted_glass_pill": { "bg": "rgba(246, 243, 236, 0.88)", "border": "1px solid rgba(246, 243, 236, 0.45)", "text": "#1E2220", "backdrop_blur": "12px" }
+        }
+      }
+    },
+    "typography": {
+      "primary_font_pairing": {
+        "display_serif": "Libre Baskerville",
+        "body_sans": "DM Sans"
+      },
+      "tabular_data_mono": {
+        "family": "IBM Plex Mono",
+        "strict_scope": "R-32 room-by-room m2 schedules, GPS stand coordinates, hole yardages, and drive-time pins only (never flat horizontal filter tab tables)"
+      },
+      "fallbacks": {
+        "serif": "'Libre Baskerville', Georgia, serif",
+        "sans": "'DM Sans', system-ui, sans-serif",
+        "mono": "'IBM Plex Mono', monospace"
+      },
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap",
+      "scales": {
+        "hero_display": {
+          "font": "Libre Baskerville",
+          "size": "clamp(2.5rem, 5.4vw, 4.75rem)",
+          "tracking": "-0.025em",
+          "leading": "1.06",
+          "weight": 400,
+          "italic_emphasis": true
+        },
+        "watermark_display": {
+          "font": "Libre Baskerville",
+          "size": "clamp(4.5rem, 13vw, 11.5rem)",
+          "tracking": "0.08em",
+          "leading": "0.9",
+          "weight": 400,
+          "opacity": 0.12
+        },
+        "section_heading": {
+          "font": "Libre Baskerville",
+          "size": "clamp(1.95rem, 3.8vw, 3.35rem)",
+          "tracking": "-0.02em",
+          "leading": "1.12",
+          "weight": 400,
+          "italic_emphasis": true
+        },
+        "stat_numeral": {
+          "font": "Libre Baskerville",
+          "size": "clamp(2.75rem, 5.2vw, 4.5rem)",
+          "tracking": "-0.03em",
+          "leading": "0.98",
+          "weight": 400,
+          "style": "italic"
+        },
+        "editorial_subhead": {
+          "font": "Libre Baskerville",
+          "size": "clamp(1.35rem, 2.1vw, 1.95rem)",
+          "tracking": "-0.015em",
+          "leading": "1.24",
+          "weight": 400
+        },
+        "body": {
+          "font": "DM Sans",
+          "size": "1rem",
+          "tracking": "0em",
+          "leading": "1.68",
+          "weights": [400, 500]
+        },
+        "body_large": {
+          "font": "DM Sans",
+          "size": "clamp(1.0625rem, 1.35vw, 1.25rem)",
+          "tracking": "-0.005em",
+          "leading": "1.62",
+          "weight": 400
+        },
+        "ui_label": {
+          "font": "DM Sans",
+          "size": "0.875rem",
+          "tracking": "0.02em",
+          "leading": "1.35",
+          "weights": [500, 600]
+        },
+        "eyebrow_mono": {
+          "font": "IBM Plex Mono",
+          "size": "0.75rem",
+          "tracking": "0.14em",
+          "leading": "1.3",
+          "transform": "uppercase",
+          "weight": 500
+        },
+        "tabular_spec": {
+          "font": "IBM Plex Mono",
+          "size": "0.875rem",
+          "tracking": "0.02em",
+          "leading": "1.45",
+          "font_variant_numeric": "tabular-nums",
+          "weights": [400, 500]
+        }
+      }
+    },
+    "layout_and_spacing": {
+      "container_max_width": "1360px",
+      "editorial_measure_max": "64ch",
+      "gutter_desktop": "clamp(1.5rem, 4vw, 3.5rem)",
+      "gutter_mobile": "1.25rem",
+      "section_py_desktop": "clamp(4.5rem, 8vw, 7.5rem)",
+      "section_py_mobile": "3.5rem",
+      "radii": {
+        "frame_lg": "20px",
+        "card_md": "14px",
+        "inset_sm": "10px",
+        "pill": "9999px",
+        "floorplan_canvas": "12px"
+      },
+      "borders": {
+        "hairline_light": "1px solid #D6CEC0",
+        "hairline_dark": "1px solid #333A36",
+        "glass_edge": "1px solid rgba(246, 243, 236, 0.32)",
+        "banned_boxed_card_grids": true
+      },
+      "elevation": {
+        "floating_glass_pill": "0 12px 32px rgba(30, 34, 32, 0.14)",
+        "floating_limestone_card": "0 20px 48px rgba(30, 34, 32, 0.16)",
+        "swatch_ring": "0 0 0 2px #F6F3EC, 0 0 0 3px #D6CEC0"
+      }
+    }
+  },
+  "tailwind_config": {
+    "theme": {
+      "extend": {
+        "colors": {
+          "kransberg": {
+            "base": "#F6F3EC",
+            "surface": "#EAE4D8",
+            "ink": "#1E2220",
+            "ink-muted": "#4E5752",
+            "dark": "#1E2220",
+            "dark-muted": "#C8CDC9",
+            "sage": "#3D5245",
+            "sage-hover": "#2E3F35",
+            "sage-on-dark": "#8BA895",
+            "ochre": "#9B6B43",
+            "ochre-text": "#7A512E",
+            "ochre-on-dark": "#D4A77E",
+            "hairline": "#D6CEC0",
+            "hairline-dark": "#333A36",
+            "sandstone": "#CFC4B2",
+            "oak": "#A67C52"
+          }
+        },
+        "fontFamily": {
+          "serif": ["Libre Baskerville", "Georgia", "serif"],
+          "sans": ["DM Sans", "system-ui", "sans-serif"],
+          "mono": ["IBM Plex Mono", "monospace"]
+        },
+        "borderRadius": {
+          "frame": "20px",
+          "card": "14px",
+          "inset": "10px",
+          "pill": "9999px"
+        },
+        "maxWidth": {
+          "estate": "1360px"
+        },
+        "transitionTimingFunction": {
+          "estate": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        "backdropBlur": {
+          "estate": "12px"
+        }
+      }
+    }
+  },
+  "component_and_rule_contracts": {
+    "global_navigation": {
+      "source": "Paper Design Pa4/a1S + Original Design mobile drawer",
+      "desktop_links_max": 4,
+      "routes": ["./the-course.html", "./valley-living.html", "./homes.html", "./clubhouse.html"],
+      "primary_cta": { "href": "./index.html#enquire", "style": "primary_sage_pill" },
+      "footer_only_excluded_from_header": ["./governance.html"],
+      "scrolled_surface": "rgba(246, 243, 236, 0.88)",
+      "scrolled_border": "1px solid #D6CEC0"
+    },
+    "global_footer": {
+      "source": "Paper Design Pa3/a1J + Memory Bank Brixsa sticky curtain-reveal",
+      "closing_banner": "full-bleed golden-hour fairway with golden_hour_footer_banner scrim",
+      "footer_surface": "#1E2220",
+      "watermark": "cropped Libre Baskerville KRANSBERG wordmark at base",
+      "includes_utility_route": "./governance.html"
+    },
+    "r26_r38_enquire_flow": {
+      "anchor_id": "#enquire",
+      "section": "Homepage Section 09 Act",
+      "source": "Original Design (Ballito Square 5-Step Single-Input) + Paper Design Pa5/a28",
+      "canvas": "Full-bleed evening veranda photography with evening_enquire_canvas scrim",
+      "strict_steps": 5,
+      "inputs_per_step_max": 1,
+      "step_contract": [
+        { "step": 1, "input_type": "lifestyle_choice_cards", "query_prefill_param": "journey" },
+        { "step": 2, "input_type": "frosted_pill_switcher_Pa5_a28" },
+        { "step": 3, "input_type": "residence_option_pills" },
+        { "step": 4, "input_type": "single_text_input_name_only" },
+        { "step": 5, "input_type": "single_text_input_whatsapp_or_email_only" }
+      ],
+      "post_submit_contract": "Calm 2-sentence written confirmation + borderless 3-point Pre Viewing Summary; zero boxed desk-brief or email preview walls",
+      "supported_journey_params": ["golf", "family", "homes", "clubhouse"]
+    },
+    "r32_architectural_floor_plan_stage": {
+      "primary_route": "./homes.html#floor-plans",
+      "homepage_preview_route": "./index.html Section 06 Consider",
+      "source": "Paper Design Pa1/aY + Original Design R-32 Module + Memory Bank Loggia status pills",
+      "surface": "#EAE4D8",
+      "required_elements": [
+        "local_2d_cad_floor_plan_assets",
+        "ibm_plex_mono_tabular_room_m2_schedule",
+        "three_circular_material_swatches_without_text_overlay",
+        "three_interior_exterior_visual_renders",
+        "frosted_pill_collection_switcher_Pa5_a28"
+      ],
+      "reference_asset_pattern": "reference-room/house-plans/house-plan-01.jpg to 03.jpg"
+    },
+    "approved_six_page_layout_guardrails": {
+      "alternating_50_50_homepage_count": 0,
+      "alternating_50_50_cap": 2,
+      "pages": {
+        "index.html": "9-step lifestyle sequence (Pa1/aJ, Pa1/a1K, Pa1/aR+a3, Pa1/a6+Brixsa, Pa5/a21+Orchard, Pa1/a8+aY, Pa1/aZ, Pa1/aG, Original+#enquire+Pa5/a28)",
+        "the-course.html": "8-part golf journey (Pa1/aS+a24, Pa1/aS+a3, Pa1/a25+Pa5/a27 aerial map, Pa1/aF [001]-[004], borderless privileges, Pa1/aU 1/4 slider, Pa1/aF gallery, Pa1/a23 CTA)",
+        "valley-living.html": "8-part family journey (Pa4/a1S, Pa1/aR collage, Pa1/a11 dark banner + 3 frosted cards, Pa1/a2 sticky proof index, Pa1/a11 accordion + stacked deck, Pa1/aG quote, Brixsa 3-lane hover, Pa3/a1J CTA)",
+        "homes.html": "6-part R-32 anchor (Pa1/aK glass spec hero, Pa5/a28+Pa1/a8 switcher, Pa1/aY+Original+Loggia #floor-plans, Pa1/aM GPS aspect bands, Pa1/a2+Loggia 3-step acquisition, twilight CTA)",
+        "clubhouse.html": "6-part shared-facilities journey (Pa4/a1U hero, Pa1/a1Y+Orchard frosted vertical pill stage, Pa1/aU 4-col portrait cards, Pa1/aU 3-portrait strip, borderless hours, Pa3/a1J CTA)",
+        "governance.html": "Footer-only utility (Pa3/a19 limestone header, Pa1/aZ floating accordion, Pa1/aF+Orchard [001]-[004] FAQ, Orchard separated HOA contact)"
+      }
+    }
+  },
+  "motion_matrix": {
+    "smooth_scroll": {
+      "library": "lenis@1.1.18",
+      "cdn": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js",
+      "options": { "lerp": 0.085, "duration": 1.15, "smoothWheel": true }
+    },
+    "animation_engine": {
+      "library": "gsap@3.12.5",
+      "plugins": ["ScrollTrigger@3.12.5"],
+      "cdn_core": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+      "cdn_scrolltrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+    },
+    "static_opacity_zero_trap_banned": true,
+    "reveal_method": "gsap.from() with clearProps: 'transform,opacity' so all elements render visible by default without JS",
+    "easing": {
+      "css": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "gsap": "power3.out",
+      "banned": ["bounce", "elastic", "linear"]
+    },
+    "durations_ms": {
+      "text_reveal": 700,
+      "image_reveal": 1100,
+      "hero_entrance": 1000,
+      "enquire_step_crossfade": 350,
+      "pill_and_accordion_transition": 380
+    },
+    "reduced_motion": "Respect prefers-reduced-motion: reduce by disabling Lenis smooth scroll and ScrollTrigger transforms"
+  },
+  "forbidden_tokens_audit": {
+    "banned_hexes": [
+      "#FFFFFF", "#000000",
+      "#5E7028", "#8CA23E",
+      "#F7F5F0", "#EFECE4", "#13231B", "#284B3A", "#A67C46",
+      "#FAF6F0", "#F1EAE0", "#261F1A", "#9E5A3C",
+      "#ECEAE5", "#F6F6F4", "#161719", "#B86B43",
+      "#F9FAF8", "#EEF1EE", "#122226", "#1E5E68"
+    ],
+    "banned_patterns": [
+      "border-line-*",
+      "static_css_opacity_0_on_data_gsap",
+      "stacked_multi_field_forms",
+      "flat_monospace_tabbed_text_tables",
+      "boxed_desk_brief_and_email_walls",
+      "dense_2x2_text_card_grids",
+      "repeating_alternating_50_50_spreads_gt_2"
+    ]
+  }
+}
