@@ -31,14 +31,14 @@
       const textEls = document.querySelectorAll('[data-gsap="reveal-text"]');
       textEls.forEach(function (el) {
         window.gsap.from(el, {
-          y: 24,
+          y: 10,
           opacity: 0,
-          duration: 0.7,
-          ease: 'power3.out',
+          duration: 0.42,
+          ease: 'power2.out',
           clearProps: 'transform,opacity',
           scrollTrigger: {
             trigger: el,
-            start: 'top 88%',
+            start: 'top 90%',
             once: true
           }
         });
@@ -47,15 +47,14 @@
       const imgEls = document.querySelectorAll('[data-gsap="reveal-image"]');
       imgEls.forEach(function (el) {
         window.gsap.from(el, {
-          scale: 1.04,
-          y: 20,
+          y: 12,
           opacity: 0,
-          duration: 1.05,
-          ease: 'power3.out',
+          duration: 0.48,
+          ease: 'power2.out',
           clearProps: 'transform,opacity',
           scrollTrigger: {
             trigger: el,
-            start: 'top 88%',
+            start: 'top 90%',
             once: true
           }
         });
@@ -234,38 +233,38 @@
 
     const holes = {
       '1': {
-        label: 'HOLE 01 · PAR 4 · OPENING MOUNTAIN FAIRWAY',
+        label: 'Hole 1 · Par 4 · Opening mountain fairway',
         yards: '388 m',
         tee: 'Elevated sandstone tee box',
         note: 'Wide welcoming landing zone framed by wild olives and morning mist lifting off the Paarl peaks.',
-        green: 'GREEN SPEED: 10.5 · PREVAILING BREEZE: SE',
+        green: 'Green speed 10.5 · Prevailing breeze SE',
         pinX: '24%',
         pinY: '62%'
       },
       '7': {
-        label: 'HOLE 07 · PAR 3 · SANDSTONE AMPHITHEATRE',
+        label: 'Hole 7 · Par 3 · Sandstone amphitheatre',
         yards: '174 m',
         tee: 'Carry over indigenous fynbos',
         note: 'Protected bentgrass green tucked beneath a natural rock ridge where club selection rewards calm patience.',
-        green: 'GREEN SPEED: 10.5 · ELEVATION DROP: 11 M',
+        green: 'Green speed 10.5 · Elevation drop 11 m',
         pinX: '48%',
         pinY: '36%'
       },
       '14': {
-        label: 'HOLE 14 · PAR 4 · WILD OLIVE CREEK',
+        label: 'Hole 14 · Par 4 · Wild olive creek',
         yards: '412 m',
         tee: 'Dogleg right over valley stream',
         note: 'Signature risk and reward approach across clear mountain water toward a two tier amphitheatre green.',
-        green: 'GREEN SPEED: 10.5 · PREVAILING BREEZE: SE',
+        green: 'Green speed 10.5 · Prevailing breeze SE',
         pinX: '64%',
         pinY: '48%'
       },
       '18': {
-        label: 'HOLE 18 · PAR 5 · CLUBHOUSE TERRACE FINISH',
+        label: 'Hole 18 · Par 5 · Clubhouse terrace finish',
         yards: '506 m',
         tee: 'Sunlit valley home stretch',
         note: 'Sweeping parkland par five finishing directly beneath the limestone terrace and warm afternoon gallery.',
-        green: 'GREEN SPEED: 10.5 · TERRACE VIEW FINISH',
+        green: 'Green speed 10.5 · Terrace view finish',
         pinX: '80%',
         pinY: '56%'
       }
@@ -577,7 +576,7 @@
         const s = Number(el.getAttribute('data-step'));
         el.classList.toggle('is-active', s === stepNum);
       });
-      if (progressEl) progressEl.textContent = 'STEP ' + stepNum + ' OF 5';
+      if (progressEl) progressEl.textContent = 'Step ' + stepNum + ' of 5';
       dots.forEach(function (dot, i) {
         dot.style.opacity = i < stepNum ? '1' : '0.32';
       });
